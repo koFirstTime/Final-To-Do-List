@@ -5,6 +5,8 @@ const List = () => {
   return (
     <div className='row'>
         <Item/>
+         <Item/>
+          <Item/>
     </div>
   )
 }
